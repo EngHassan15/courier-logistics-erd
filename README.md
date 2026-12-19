@@ -14,4 +14,8 @@ A 3NF relational database design (ERD & Schema) for a courier and logistics syst
 ![ERD Diagram](docs/erd.png)
 
 ## SQL Schema
-Table definitions will be added in `sql/schema.sql`.
+The physical schema is available in [`sql/schema.sql`](sql/schema.sql) and includes:
+- Primary & foreign key constraints across all 6 tables.
+- Uniqueness rules (`phone`, `email`, `tracking_number`).
+- Non-negative checks on `shipping_fee`, `cod_amount`, and `amount_collected`.
+- Performance indexes on shipment lookups, tracking timelines, and COD settlement status.
